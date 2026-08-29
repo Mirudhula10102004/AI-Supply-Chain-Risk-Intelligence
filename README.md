@@ -1,5 +1,7 @@
 \# 🚦 RiskIntel
 
+
+
 \### AI Supply Chain Risk Analysis using Multi-Agent Systems
 
 
@@ -14,13 +16,13 @@
 
 <p align="center">
 
-&#x20; <img src="https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge\&logo=python\&logoColor=white" />
+&#x20; <img src="https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge\&logo=python\&logoColor=white">
 
-&#x20; <img src="https://img.shields.io/badge/FastAPI-Backend-009688?style=for-the-badge\&logo=fastapi\&logoColor=white" />
+&#x20; <img src="https://img.shields.io/badge/FastAPI-Backend-009688?style=for-the-badge\&logo=fastapi\&logoColor=white">
 
-&#x20; <img src="https://img.shields.io/badge/React-Frontend-61DAFB?style=for-the-badge\&logo=react\&logoColor=111827" />
+&#x20; <img src="https://img.shields.io/badge/React-Frontend-61DAFB?style=for-the-badge\&logo=react\&logoColor=111827">
 
-&#x20; <img src="https://img.shields.io/badge/Scikit--learn-ML-F7931E?style=for-the-badge\&logo=scikit-learn\&logoColor=white" />
+&#x20; <img src="https://img.shields.io/badge/Scikit--learn-ML-F7931E?style=for-the-badge\&logo=scikit-learn\&logoColor=white">
 
 </p>
 
@@ -28,11 +30,11 @@
 
 <p align="center">
 
-&#x20; <img src="https://img.shields.io/badge/Random%20Forest-Logistics%20Prediction-16A34A?style=flat-square" />
+&#x20; <img src="https://img.shields.io/badge/Random%20Forest-Logistics%20Prediction-16A34A?style=flat-square">
 
-&#x20; <img src="https://img.shields.io/badge/Multi--Agent%20System-AI-7C3AED?style=flat-square" />
+&#x20; <img src="https://img.shields.io/badge/Multi--Agent%20System-AI-7C3AED?style=flat-square">
 
-&#x20; <img src="https://img.shields.io/badge/Status-Completed-16A34A?style=flat-square" />
+&#x20; <img src="https://img.shields.io/badge/Status-Completed-16A34A?style=flat-square">
 
 </p>
 
@@ -50,7 +52,7 @@
 
 
 
-Instead of depending on a single risk indicator, RiskIntel analyzes:
+The system analyzes:
 
 
 
@@ -58,11 +60,7 @@ Instead of depending on a single risk indicator, RiskIntel analyzes:
 
 
 
-and consolidates the resulting intelligence through \*\*Decision AI\*\*.
-
-
-
-The platform provides a centralized dashboard for risk monitoring, logistics prediction, alerts, execution tracking, and conversational access to supply-chain intelligence.
+The resulting intelligence is consolidated through \*\*Decision AI\*\* to identify the highest-priority risk and generate an operational recommendation.
 
 
 
