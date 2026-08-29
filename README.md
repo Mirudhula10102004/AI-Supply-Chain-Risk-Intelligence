@@ -1,207 +1,282 @@
-# RiskIntel
+RISKINTEL
 
-## AI Supply Chain Risk Analysis using Multi-Agent Systems
+AI Supply Chain Risk Analysis using Multi-Agent Systems
 
-**Multi-Agent AI | Machine Learning | Decision Intelligence | Supply Chain Risk**
+Six AI Specialists. One Supply Chain Decision.
 
----
+RiskIntel is an AI-driven supply-chain risk intelligence platform that analyzes multiple operational risk dimensions, combines specialized agent outputs, and converts them into prioritized decision support.
 
-## Project Overview
+The Idea
 
-RiskIntel is an AI-based supply-chain risk intelligence system developed to analyze multiple operational risk dimensions through specialized risk agents.
+Supply-chain risk rarely comes from one place.
 
-The system analyzes supplier, inventory, demand, external, and logistics risks and combines the generated outputs through a Decision AI layer to provide an overall risk assessment and operational recommendation.
+A supplier delay can create inventory pressure. Demand changes can increase operational stress. External disruptions can affect delivery performance. Logistics conditions can introduce shipment-level risk.
 
-The platform is implemented as a web-based application with a React frontend and FastAPI backend.
+RiskIntel brings these signals together through a multi-agent architecture.
 
----
+Supplier Risk       41.30 / 100   MEDIUM
+Inventory Risk      20.30 / 100   LOW
+Demand Risk         22.11 / 100   LOW
+External Risk       33.72 / 100   LOW
+                         |
+                         v
+                   DECISION AI
+                         |
+                         v
+              Overall Risk 29.36
+                         |
+                         v
+             PRIORITIZED ACTION
 
-## Key Features
+Meet the AI Team
 
-* Supplier Risk Analysis
-* Inventory Risk Analysis
-* Demand Risk Analysis
-* External Risk Analysis
-* Logistics Risk Prediction
-* Random Forest Machine Learning Model
-* Decision AI
-* Risk Alerts
-* Agent Execution Monitoring
-* RiskIntel AI Chatbot
-* Interactive Enterprise Dashboard
+Agent
 
----
+Role
 
-## Multi-Agent Architecture
+Supplier Risk Agent
 
-```text
-Supply Chain Data
-        |
-        v
-Data Processing
-        |
-        +-------------------+-------------------+
-        |                   |                   |
-        v                   v                   v
-Supplier Agent       Inventory Agent      Demand Agent
-        |                   |                   |
-        v                   v                   v
-Supplier Risk        Inventory Risk        Demand Risk
-        |                   |                   |
-        +-------------------+-------------------+
-                            |
-              +-------------+-------------+
-              |                           |
-              v                           v
-      External Risk Agent        Logistics Risk Agent
-              |                           |
-              v                           v
-       External Risk              Random Forest ML
-                                          |
-                                          v
-                                Logistics Prediction
-              |                           |
-              +-------------+-------------+
-                            |
-                            v
-                      Decision AI
-                            |
-              +-------------+-------------+
-              |             |             |
-              v             v             v
-         Overall Risk    Risk Alerts   Recommendation
-              |
-              v
-       RiskIntel Dashboard
-              |
-        +-----+-----+
-        |           |
-        v           v
-     Chatbot    Activity Logs
-```
+Detects supplier delivery and disruption risk
 
----
+Inventory Risk Agent
 
-## System Workflow
+Identifies inventory and order-quantity pressure
 
-```text
-Supply Chain Dataset
-        |
-        v
-Data Processing
-        |
-        v
-Specialized Risk Agents
-        |
-        v
-Logistics ML Prediction
-        |
-        v
+Demand Risk Agent
+
+Analyzes demand variation and high-demand patterns
+
+External Risk Agent
+
+Evaluates disruption and cancellation indicators
+
+Logistics Risk Agent
+
+Predicts shipment risk using Random Forest
+
 Decision AI
-        |
-        v
-Overall Risk and Recommendation
-        |
-        v
-Risk Alerts and Execution Monitoring
-        |
-        v
-RiskIntel Dashboard and Chatbot
-```
 
----
+Combines risk outputs and recommends the response
 
-## Verified Results
+How RiskIntel Works
 
-The system was tested using **180,519 supply-chain records**.
+                    SUPPLY CHAIN DATA
+                           |
+                           v
+                 DATA PROCESSING
+                           |
+        +------------------+------------------+
+        |                  |                  |
+        v                  v                  v
+     SUPPLIER          INVENTORY            DEMAND
+       AGENT             AGENT              AGENT
+        |                  |                  |
+        +------------------+------------------+
+                           |
+                +----------+----------+
+                |                     |
+                v                     v
+            EXTERNAL              LOGISTICS
+              AGENT                 AGENT
+                |                     |
+                |                RANDOM FOREST
+                |                     |
+                +----------+----------+
+                           |
+                           v
+                      DECISION AI
+                           |
+             +-------------+-------------+
+             |             |             |
+             v             v             v
+         OVERALL RISK   RISK ALERTS   RECOMMENDATION
+                           |
+                           v
+                  RISKINTEL DASHBOARD
+                      /                              /                           CHATBOT      ACTIVITY LOGS
 
-| Risk Dimension |       Score | Level  |
-| -------------- | ----------: | ------ |
-| Supplier       | 41.30 / 100 | MEDIUM |
-| Inventory      | 20.30 / 100 | LOW    |
-| Demand         | 22.11 / 100 | LOW    |
-| External       | 33.72 / 100 | LOW    |
-| Overall        | 29.36 / 100 | LOW    |
+Live Risk Snapshot
 
-### Highest Risk
+Validated using 180,519 supply-chain records.
 
-**Supplier - 41.30 / 100**
+Risk Area
 
-### Supplier Indicators
+Score
 
-* Late delivery rate: **54.83%**
-* Disruption rate: **9.73%**
+Status
 
-### Logistics Prediction Test
+Supplier
 
-* Risk probability: **41.99%**
-* Risk level: **MEDIUM**
-* Model: **Random Forest**
-* Prediction: **No Late Delivery Risk**
+41.30 / 100
 
----
+MEDIUM
 
-## Decision AI
+Inventory
 
-Decision AI combines the available risk outputs and identifies the highest-priority risk.
+20.30 / 100
 
-```text
+LOW
+
+Demand
+
+22.11 / 100
+
+LOW
+
+External
+
+33.72 / 100
+
+LOW
+
+Overall
+
+29.36 / 100
+
+LOW
+
+Current Priority
+
+Supplier Risk — 41.30 / 100
+
+Key supplier indicators:
+
+Late delivery rate: 54.83%
+
+Disruption rate: 9.73%
+
+Decision AI
+
+Decision AI acts as the final synthesis layer.
+
 Overall Risk        : 29.36 / 100
 Overall Risk Level  : LOW
 Highest Risk        : Supplier
 Highest Risk Score  : 41.30 / 100
-```
 
-### Recommendation
+Recommended Response
 
-> Monitor high-risk suppliers and diversify supplier dependency to reduce delivery disruption.
+Monitor high-risk suppliers and diversify supplier dependency to reduce delivery disruption.
 
----
+Logistics Intelligence
 
-## RiskIntel AI Chatbot
+The Logistics Risk Agent uses a trained Random Forest model for shipment-level prediction.
 
-The chatbot provides conversational access to the current supply-chain risk intelligence generated by the system.
+Verified Test
 
-### Example Queries
+Risk Probability : 41.99%
+Risk Level       : MEDIUM
+Prediction       : No Late Delivery Risk
+Model            : Random Forest
 
-```text
+The model evaluates shipment and order attributes provided through the Logistics interface.
+
+Risk Alerts
+
+RiskIntel converts important risk signals into operational alerts.
+
+Example priority signals include:
+
+Supplier risk requires attention
+Supplier Risk: 41.30 / 100
+
+Delivery performance requires monitoring
+Late Delivery Rate: 54.83%
+
+Agent Activity
+
+RiskIntel provides execution-level visibility into the multi-agent pipeline.
+
+Each execution records:
+
+Execution ID
+
+Agent
+
+Timestamp
+
+Status
+
+Message
+
+Duration
+
+Verified Execution
+
+Execution ID : 20260827_212041
+Status       : completed
+Duration     : 150.42 seconds
+Total Logs   : 33
+
+RiskIntel AI
+
+The integrated chatbot provides conversational access to current supply-chain risk intelligence.
+
+Try asking
+
 What is the highest risk?
 Compare all risks
 Why is supplier risk high?
 What does Decision AI recommend?
-```
 
 Example:
 
-```text
 User:
 What is the highest risk?
 
 RiskIntel AI:
-Supplier is currently the highest-risk dimension at
-41.3/100 (MEDIUM).
-```
+Supplier is currently the highest-risk dimension
+at 41.3 / 100 (MEDIUM).
 
----
+Product Architecture
 
-## Technology Stack
++------------------------------------------------------+
+|                    RISKINTEL                         |
+|            Supply Chain Intelligence                |
++------------------------------------------------------+
+                         |
+                         v
++------------------------------------------------------+
+|                  React Dashboard                     |
+|  Risk Views | Alerts | Decision AI | Chatbot | Logs |
++------------------------------------------------------+
+                         |
+                      REST API
+                         |
+                         v
++------------------------------------------------------+
+|                     FastAPI                          |
+|              Backend Intelligence Layer              |
++------------------------------------------------------+
+             |             |             |
+             v             v             v
+       Risk Agents     ML Model      Execution Logs
+             |             |
+             +-------> Decision AI
+                         |
+                         v
+                 Actionable Insight
 
-| Layer             | Technology      |
-| ----------------- | --------------- |
-| Frontend          | React.js, Vite  |
-| Backend           | Python, FastAPI |
-| Data Processing   | Pandas          |
-| Machine Learning  | Scikit-learn    |
-| ML Algorithm      | Random Forest   |
-| Model Storage     | Joblib          |
-| API Communication | Axios           |
-| Data Format       | CSV             |
+Technology Stack
 
----
+Frontend
 
-## Project Structure
+React.js | Vite | Axios | HTML | CSS
 
-```text
+Backend
+
+Python | FastAPI | Pandas | Joblib
+
+Machine Learning
+
+Scikit-learn | Random Forest
+
+Data
+
+Supply-chain CSV dataset | 180,519 records
+
+Project Structure
+
 AI-Supply-Chain-Risk-Intelligence/
 |
 +-- agents/
@@ -237,139 +312,159 @@ AI-Supply-Chain-Risk-Intelligence/
 +-- package.json
 +-- package-lock.json
 +-- README.md
-```
 
----
+Run Locally
 
-## Run the Project
-
-### Backend
+Backend
 
 From the project root:
 
-```powershell
-.\venv\Scripts\Activate.ps1
+.
+env\Scripts\Activate.ps1
 uvicorn backend.api:app --reload
-```
 
-Backend URL:
+Backend:
 
-```text
 http://127.0.0.1:8000
-```
 
-### Frontend
+Frontend
 
 Open a second terminal:
 
-```powershell
 cd frontend
 npm install
 npm run dev
-```
 
-Frontend URL:
+Frontend:
 
-```text
 http://localhost:5173
-```
 
----
+API
 
-## API Endpoints
+Method
 
-| Method | Endpoint             | Purpose                           |
-| ------ | -------------------- | --------------------------------- |
-| GET    | `/`                  | API health check                  |
-| GET    | `/risk/latest`       | Latest risk results               |
-| POST   | `/agents/run`        | Run complete multi-agent pipeline |
-| GET    | `/agents/status`     | Current execution status          |
-| GET    | `/agents/log`        | Agent execution logs              |
-| GET    | `/supplier/risk`     | Supplier risk analysis            |
-| GET    | `/inventory/risk`    | Inventory risk analysis           |
-| GET    | `/demand/risk`       | Demand risk analysis              |
-| GET    | `/external/risk`     | External risk analysis            |
-| GET    | `/decision/risk`     | Decision AI result                |
-| POST   | `/predict/logistics` | Logistics risk prediction         |
+Endpoint
 
----
+Purpose
 
-## Execution Monitoring
+GET
 
-The system records execution-level information for the multi-agent pipeline.
+/
 
-Recorded information includes:
+API health check
 
-* Execution ID
-* Agent name
-* Timestamp
-* Status
-* Message
-* Duration
+GET
 
-### Verified Execution
+/risk/latest
 
-```text
-Execution ID : 20260827_212041
-Status       : completed
-Duration     : 150.42 seconds
-Total Logs   : 33
-```
+Latest risk results
 
----
+POST
 
-## Application Modules
+/agents/run
 
-The RiskIntel application contains:
+Run complete multi-agent pipeline
 
-1. Dashboard
-2. Supplier Risk
-3. Inventory Risk
-4. Demand Intelligence
-5. Logistics Risk
-6. External Risk
-7. Decision AI
-8. Risk Alerts
-9. Agent Activity
-10. RiskIntel AI Chatbot
+GET
 
----
+/agents/status
 
-## Project Status
+Current execution status
 
-Core implementation and functional validation have been completed.
+GET
 
-The system includes:
+/agents/log
 
-* Multi-agent supply-chain risk analysis
-* Random Forest logistics prediction
-* Decision AI
-* Risk alerts
-* Agent execution monitoring
-* React dashboard
-* FastAPI backend
-* RiskIntel AI chatbot
+Agent execution logs
 
----
+GET
 
-## Internship Project
+/supplier/risk
 
-**Project Title:** AI Supply Chain Risk Analysis using Multi-Agent Systems
+Supplier risk
 
-**Project Name:** RiskIntel - AI Supply Chain Risk Intelligence
+GET
 
-**Organization:** GradTwin
+/inventory/risk
 
-**Internship:** Machine Learning Internship
+Inventory risk
 
-**Project Period:** June 2026 - August 2026
+GET
 
-**Author:** Mirudhula K
+/demand/risk
 
----
+Demand risk
 
-## Author
+GET
 
-**Mirudhula K**
+/external/risk
 
-B.Tech Artificial Intelligence and Data Science
+External risk
+
+GET
+
+/decision/risk
+
+Decision AI
+
+POST
+
+/predict/logistics
+
+Logistics prediction
+
+Why Multi-Agent AI?
+
+A single model cannot represent every supply-chain risk equally well.
+
+RiskIntel separates the problem into specialized analytical responsibilities and then uses Decision AI to combine the resulting intelligence.
+
+This provides:
+
+Specialized Analysis -> Risk Synthesis -> Prioritization -> Action
+
+Project Status
+
+Core implementation completed and validated.
+
+Multi-agent risk analysis
+
+Supplier risk
+
+Inventory risk
+
+Demand intelligence
+
+External risk
+
+Logistics Random Forest prediction
+
+Decision AI
+
+Risk alerts
+
+Agent execution monitoring
+
+RiskIntel AI chatbot
+
+React dashboard
+
+FastAPI backend
+
+End-to-end validation
+
+Internship Project
+
+Project: AI Supply Chain Risk Analysis using Multi-Agent Systems
+
+Platform: RiskIntel - AI Supply Chain Risk Intelligence
+
+Organization: GradTwin
+
+Program: Machine Learning Internship
+
+Project Period: June 2026 - August 2026
+
+Author: Mirudhula K
+
+Turning supply-chain data into actionable AI intelligence.
